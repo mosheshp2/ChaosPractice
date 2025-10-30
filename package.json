@@ -1,0 +1,21 @@
+{
+  "name": "chaos-practice",
+  "version": "1.0.0",
+  "description": "Simple Express app exposing one endpoint that uses request to call an external API",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "watch": "nodemon src/index.js"
+  },
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^4.18.2",
+    "request": "^2.88.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
